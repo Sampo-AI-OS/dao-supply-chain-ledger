@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${APP_PORT:-18003}:8000"
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///./supply_chain.db}
+      SECRET_KEY: ${SECRET_KEY:-dev-only-change-me}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-change-me}
+      DAO_HUB_URL: ${DAO_HUB_URL:-http://host.docker.internal:8000/api/v1}
+      DAO_NODE_ID: ${DAO_NODE_ID:-}
+      ETH_PROVIDER_URI: ${ETH_PROVIDER_URI:-}
+      BLOCKCHAIN_CONTRACT_ADDRESS: ${BLOCKCHAIN_CONTRACT_ADDRESS:-}
+      BLOCKCHAIN_PRIVATE_KEY: ${BLOCKCHAIN_PRIVATE_KEY:-}
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
