@@ -1,10 +1,10 @@
 # DAO Supply Chain Ledger
 
-DAO Supply Chain Ledger is a curated public-edition node from the Sampo AI OS ecosystem. It provides the operational provenance layer behind DAO Hub's supply-chain surfaces: tracked products, auditable transfer events, hash-based integrity records, and optional Ethereum anchoring.
+DAO Supply Chain Ledger is a provenance and audit node from the Sampo AI OS ecosystem. It provides the provenance layer behind DAO Hub's supply-chain surfaces: tracked products, auditable transfer events, hash-based integrity records, and optional Ethereum anchoring.
 
 This repository should be read as a standalone node around DAO Hub, not as the hub itself. DAO Hub remains the orchestration center. This node provides one concrete operational subsystem that the hub can point to for provenance, ledger events, and audit visibility.
 
-See `PUBLIC_EDITION_SCOPE.md` for what is included here and what was intentionally left out.
+See `PUBLIC_EDITION_SCOPE.md` for repository scope and runtime notes.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-service-009688)
@@ -12,7 +12,7 @@ See `PUBLIC_EDITION_SCOPE.md` for what is included here and what was intentional
 
 ## What This Node Does
 
-The public edition exposes three core capability groups:
+This repository exposes three core capability groups:
 
 1. Product registry
    Create and list supply-chain-tracked products with basic provenance metadata.
@@ -34,7 +34,7 @@ The public edition exposes three core capability groups:
 
 ## Architecture Overview
 
-The public edition is intentionally compact.
+The repository is intentionally compact.
 
 - `main.py` contains the API and route wiring
 - `database.py`, `models.py`, `schemas.py`, `crud.py`, `auth.py`, and `blockchain.py` hold the node logic

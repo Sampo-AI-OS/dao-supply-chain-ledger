@@ -1,12 +1,12 @@
 # Public Edition Scope
 
-This folder contains the curated public-edition version of the Supply Chain Audit Ledger node that sits around DAO Hub inside the Sampo AI OS ecosystem.
+This folder contains the public repository version of the Supply Chain Audit Ledger node that sits around DAO Hub inside the Sampo AI OS ecosystem.
 
 This node is published separately because it gives DAO Hub a concrete operational subsystem: auditable products, transfer events, and optional blockchain anchoring for provenance records.
 
-## Included
+## Repository Focus
 
-This public edition intentionally includes:
+This repository includes:
 
 - a working FastAPI backend for product tracking and audit events
 - optional blockchain anchoring with a safe simulation fallback
@@ -14,15 +14,9 @@ This public edition intentionally includes:
 - a small automated test suite for the public API surface
 - documentation that explains the node's role relative to DAO Hub
 
-## Intentionally Excluded
+## Repository Boundary
 
-This repository does not include:
-
-- the stale alternate app branch from the original source snapshot
-- unfinished frontend assets that are not required for the public runtime
-- private downstream ecosystem orchestration or internal business logic
-- unpublished commercial, planning, or sales artifacts
-- any broader private implementation that would expose disproportionate product moat
+This repository focuses on provenance, audit events, and anchoring workflows rather than bundling unrelated ecosystem components.
 
 ## Narrative Role
 
